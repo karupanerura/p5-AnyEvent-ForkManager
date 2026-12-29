@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/karupanerura/p5-AnyEvent-ForkManager.svg?branch=master)](https://travis-ci.org/karupanerura/p5-AnyEvent-ForkManager)
+[![Actions Status](https://github.com/karupanerura/p5-AnyEvent-ForkManager/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/p5-AnyEvent-ForkManager/actions)
 # NAME
 
 AnyEvent::ForkManager - A simple parallel processing fork manager with AnyEvent

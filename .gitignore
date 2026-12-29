@@ -1,5 +1,6 @@
 AnyEvent-ForkManager-*
 .*
+!.github/
 !.gitignore
 !.shipit
 !.dim.pl
